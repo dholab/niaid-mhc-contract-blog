@@ -1,0 +1,20 @@
+---
+title: "Welcome: improved MHC class II primers in macaques"
+date: 2026-12-03
+categories: [news, MHC class II]
+description: "What this blog will cover."
+draft: true
+---
+
+<!-- Draft placeholder. Set `draft: false` (or delete the line) when ready to publish. -->
+
+## Why new MHC class II primers?
+
+_TODO: background on macaque MHC class II genotyping and the limits of existing primers._
+
+## What's coming
+
+- Primer design
+- Validation and amplification performance
+- Allele detection compared with existing primers
+- Data and code availability

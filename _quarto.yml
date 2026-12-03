@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Macaque MHC Class II Primers"
+  description: "A public data blog from the DHO lab describing improved MHC class II primers for macaque genotyping."
+  site-url: "https://dholab.github.io/macaque-mhc-ii-primers/"
+  repo-url: "https://github.com/dholab/macaque-mhc-ii-primers"
+  repo-actions: [source, issue]
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/dholab/macaque-mhc-ii-primers
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    code-fold: true
+    code-tools: true
+
+execute:
+  # Code is run on your machine with `quarto render`; results are frozen in _freeze/
+  # and committed, so GitHub Actions only publishes them without re-running analyses.
+  freeze: auto

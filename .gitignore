@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+.DS_Store
+*_files/
+.Rproj.user/
+.ipynb_checkpoints/
+__pycache__/

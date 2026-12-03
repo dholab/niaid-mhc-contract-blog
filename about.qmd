@@ -1,0 +1,10 @@
+---
+title: "About"
+---
+
+This blog is maintained by the [DHO lab](https://github.com/dholab). It describes
+the design, validation, and performance of improved primers for genotyping MHC
+class II genes in macaques.
+
+All posts, code, and data are public in the
+[GitHub repository](https://github.com/dholab/macaque-mhc-ii-primers).

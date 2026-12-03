@@ -1,0 +1,4 @@
+# Options applied to every post
+freeze: auto
+title-block-banner: true
+author: "DHO lab"
