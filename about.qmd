@@ -1,10 +1,17 @@
 ---
 title: "About"
+toc: false
 ---
 
-This blog is maintained by the [DHO lab](https://github.com/dholab). It describes
-the design, validation, and performance of improved primers for genotyping MHC
-class II genes in macaques.
+This blog is written by members of the [DHO lab](https://github.com/dholab). We use
+it to share primer designs, protocols and data from our macaque MHC genotyping work
+as they develop, rather than waiting for a paper. Posts are updated as lab results
+come in; each post keeps a dated log of changes.
 
-All posts, code, and data are public in the
-[GitHub repository](https://github.com/dholab/macaque-mhc-ii-primers).
+Every post lists its authors. Some posts are drafted with
+[Claude](https://www.anthropic.com/claude), an AI model made by Anthropic, working from
+our data and direction; those posts say so, and the listed authors are responsible for their content.
+
+The posts, data and code are public in the
+[GitHub repository](https://github.com/dholab/niaid-mhc-contract-blog). Questions and
+corrections are welcome as GitHub issues.

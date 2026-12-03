@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 408" width="700" height="408" role="img" aria-label="Primer mismatch summary" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Primer mismatch summary</title>
+<style>.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
+<rect width="700" height="408" fill="#ffffff"/>
+<text x="305.0" y="56.0" font-size="12" fill="#1b7837" text-anchor="middle" font-weight="600" >DPB-F-26</text>
+<text x="455.0" y="56.0" font-size="12" fill="#b35806" text-anchor="middle" font-weight="600" >Old reverse</text>
+<text x="605.0" y="56.0" font-size="12" fill="#2166ac" text-anchor="middle" font-weight="600" >DPB-R-26 (new)</text>
+<text x="10.0" y="88.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >MCM M1</text>
+<text x="92.0" y="88.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mafa-DPB1*19:03</text>
+<rect x="233" y="72" width="144" height="24" rx="4" fill="#ffccbc"/>
+<text x="305.0" y="88.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >3 mismatches</text>
+<rect x="383" y="72" width="144" height="24" rx="4" fill="#ef9a9a"/>
+<text x="455.0" y="88.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >site disrupted (6-nt insertion)</text>
+<rect x="533" y="72" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="88.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="116.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >MCM M2</text>
+<text x="92.0" y="116.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mafa-DPB1*20:01</text>
+<rect x="233" y="100" width="144" height="24" rx="4" fill="#ffe0b2"/>
+<text x="305.0" y="116.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >2 mismatches</text>
+<rect x="383" y="100" width="144" height="24" rx="4" fill="#ef9a9a"/>
+<text x="455.0" y="116.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >site disrupted (6-nt insertion)</text>
+<rect x="533" y="100" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="116.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="144.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >MCM M3</text>
+<text x="92.0" y="144.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mafa-DPB1*09:02</text>
+<rect x="233" y="128" width="144" height="24" rx="4" fill="#fff8e1"/>
+<text x="305.0" y="144.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >1 mismatch</text>
+<rect x="383" y="128" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="455.0" y="144.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="533" y="128" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="144.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="172.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >MCM M4</text>
+<text x="92.0" y="172.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mafa-DPB1*03:03</text>
+<rect x="233" y="156" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="305.0" y="172.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="383" y="156" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="455.0" y="172.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="533" y="156" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="172.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="200.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >MCM M5</text>
+<text x="92.0" y="200.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mafa-DPB1*04:01:01:01</text>
+<rect x="233" y="184" width="144" height="24" rx="4" fill="#fff8e1"/>
+<text x="305.0" y="200.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >1 mismatch</text>
+<rect x="383" y="184" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="455.0" y="200.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="533" y="184" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="200.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="228.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >MCM M6</text>
+<text x="92.0" y="228.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mafa-DPB1*04:01:01:02</text>
+<rect x="233" y="212" width="144" height="24" rx="4" fill="#fff8e1"/>
+<text x="305.0" y="228.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >1 mismatch</text>
+<rect x="383" y="212" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="455.0" y="228.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="533" y="212" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="228.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="256.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >MCM M7</text>
+<text x="92.0" y="256.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mafa-DPB1*03:03:01:02</text>
+<rect x="233" y="240" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="305.0" y="256.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="383" y="240" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="455.0" y="256.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="533" y="240" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="256.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="284.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >Cyno ref.</text>
+<text x="92.0" y="284.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >T2T-MFA8</text>
+<rect x="233" y="268" width="144" height="24" rx="4" fill="#ffccbc"/>
+<text x="305.0" y="284.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >3 mismatches</text>
+<rect x="383" y="268" width="144" height="24" rx="4" fill="#ef9a9a"/>
+<text x="455.0" y="284.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >site disrupted (6-nt insertion)</text>
+<rect x="533" y="268" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="284.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<text x="10.0" y="312.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >Rhesus ref.</text>
+<text x="92.0" y="312.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >T2T-MMU8</text>
+<rect x="233" y="296" width="144" height="24" rx="4" fill="#fff8e1"/>
+<text x="305.0" y="312.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >1 mismatch</text>
+<rect x="383" y="296" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="455.0" y="312.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="533" y="296" width="144" height="24" rx="4" fill="#fff8e1"/>
+<text x="605.0" y="312.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >1 mismatch</text>
+<text x="10.0" y="340.0" font-size="12" fill="#1f2328" text-anchor="start" font-weight="600" >Rhesus ref.</text>
+<text x="92.0" y="340.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Mmul_10</text>
+<rect x="233" y="324" width="144" height="24" rx="4" fill="#fff8e1"/>
+<text x="305.0" y="340.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="normal" >1 mismatch</text>
+<rect x="383" y="324" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="455.0" y="340.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<rect x="533" y="324" width="144" height="24" rx="4" fill="#e8f5e9"/>
+<text x="605.0" y="340.0" font-size="12" fill="#1f2328" text-anchor="middle" font-weight="600" >perfect match</text>
+<circle cx="234" cy="372" r="4" fill="#c62828"/>
+<text x="244.0" y="376.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >mismatch within 5 nt of the primer’s 3′ end</text>
+<text x="10.0" y="396.0" font-size="11" fill="#59636e" text-anchor="start" font-weight="normal" >Degenerate base Y in DPB-R-26 counts as a match for C or T.</text>
+</svg>

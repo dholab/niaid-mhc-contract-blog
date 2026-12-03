@@ -1,0 +1,4 @@
+name	role	status	sequence_5to3	strand	geneious_tm_c	idt_tm_c	source
+DPB-F-26	forward	kept (unchanged)	GCAGCTCTTTTCATTTTGCCATCC	+	61.7	57.5	O'Connor et al. 2007; Otting et al. 2017; Shortreed et al. 2020 (DPB-5'UTR)
+DPB-R-old	reverse	retired	GTCCTGGAACCAGGTGCTAACG	-	63.1		O'Connor et al. 2007; Otting et al. 2017; Shortreed et al. 2020 (DPB-3'UTR)
+DPB-R-26	reverse	new	TGCTTGTTCYAAGGCACATTAGTC	-	59.3/61.8	56.5	New design (this post)

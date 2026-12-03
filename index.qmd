@@ -1,11 +1,15 @@
 ---
-title: "Macaque MHC Class II Primers"
+title: "NIAID MHC Contract Blog"
 listing:
   contents: posts
   sort: "date desc"
   type: default
-  categories: true
+  fields: [date, title, subtitle, description]
+  categories: false
   feed: true
-page-layout: full
-title-block-banner: true
+page-layout: article
+toc: false
 ---
+
+Methods notes and data from the DHO lab on genotyping the major histocompatibility
+complex (MHC) of macaques.

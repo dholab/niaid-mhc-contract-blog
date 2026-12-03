@@ -1,0 +1,142 @@
+---
+title: "A new 3′UTR reverse primer for full-length DPB1 cDNA in macaques"
+subtitle: "MHC class II UTR primers, part 1: DPB1"
+author:
+  - name: Roger Wiseman
+  - name: Julie Karl
+date: 2026-12-03
+categories: [MHC class II, DPB1, primer design, cynomolgus macaque, rhesus macaque]
+description: >
+  The reverse primer we have used for macaque DPB1 cDNA binds a site that is
+  disrupted in some DPB1 lineages. A replacement 34 nt upstream matches every
+  macaque DPB1 sequence we checked.
+bibliography: references.bib
+---
+
+*This post was prepared by Claude Opus 5.5 (medium effort) from our alignments,
+primer designs and notes. The new primer has been ordered but not yet tested; we will
+add PCR results here when we have them (see the [update log](#update-log)).*
+
+We genotype macaque MHC class II genes by amplifying full-length cDNA with primers in
+the 5′ and 3′ untranslated regions (UTRs) and sequencing the products on long-read
+platforms. Placing primers in the UTRs means one PCR captures the whole coding sequence
+of each allele. Primers inside exons give shorter products that miss part of the coding
+sequence, so we avoid them for allele discovery.
+
+The DPB primer pair we have used for this has a long history in macaque class II work
+[@oconnor2007; @otting2017; @shortreed2020]. We have occasionally lost DPB1 alleles
+with it. New genome assemblies, including telomere-to-telomere (T2T) references for
+cynomolgus and rhesus macaques and genomic sequences for all seven Mauritian
+cynomolgus macaque (MCM) MHC haplotypes, gave us a chance to check why. This post covers
+DPB1; posts on DRB, DQA, DQB and DPA will follow.
+
+In short: the old reverse primer's site carries a 6-nt insertion in some DPB1
+lineages, including the alleles on MCM haplotypes M1 and M2. We have designed a new
+reverse primer, DPB-R-26, against a conserved site 34 nt upstream and kept the forward
+primer.
+
+## Sequences
+
+We compared genomic DPB1 sequences, so the exon–intron structure around each primer is
+visible. MCM descend from a small founder population and carry seven common MHC
+haplotypes, M1–M7; each MCM sequence below is the DPB1 gene from one of them. Allele
+names follow [IPD-MHC](https://www.ebi.ac.uk/ipd/mhc/). Macaques also have a *DPB2*
+gene; we confirmed the primers do not match it, but it is not discussed further here.
+
+| Sequence | Species | Source |
+|---|---|---|
+| MCM haplotypes M1–M7 | *M. fascicularis* | Genomic DPB1 from each MCM MHC haplotype |
+| T2T-MFA8 | *M. fascicularis* | Cynomolgus T2T reference genome (NC_088378) |
+| T2T-MMU8 | *M. mulatta* | Rhesus T2T reference genome T2T-MMU8v2.0 (NC_133409.1) |
+| Mmul_10 | *M. mulatta* | Rhesus reference genome Mmul_10 (NC_041757.1) |
+| GRCh38, T2T-CHM13 | *H. sapiens* | Used only for the HLA-DPB1 transcript annotation |
+
+## Where the primers bind
+
+For cDNA, each primer has to sit in sequence that survives splicing and must not cross
+an exon–exon junction. The forward primer, DPB-F-26, is in the 5′UTR of exon 1: it
+starts 36 nt upstream of the start codon and ends 12 nt before it. Both reverse primers
+are in the 3′UTR near the start of the last exon (exon 6 in the RefSeq HLA-DPB1
+transcript). Every macaque sequence has the same splice acceptor (`CCCCCACAG|`) at the
+start of that exon, and DPB-R-26 begins 21 nt after it in all of them.
+
+![Primer positions on DPB1 genomic DNA (top) and on the spliced transcript (bottom), to scale, from the MCM M4 sequence. The primers are about 10 kb apart in the genome and about 0.9 kb apart in cDNA.](figures/transcript_map.svg){#fig-map .column-body-outset fig-alt="Diagram of the DPB1 gene with six exons. The forward primer is in the exon 1 5′UTR; the old and new reverse primers are near the start of the 3′UTR exon. The predicted cDNA product with the new primer pair is about 862 bp."}
+
+## The old reverse primer site
+
+@fig-reverse aligns the start of the 3′UTR exon across the ten macaque sequences. The
+old reverse primer matches MCM M3–M7, T2T-MMU8 and Mmul_10 exactly. In MCM M1
+(*Mafa-DPB1\*19:03*), MCM M2 (*Mafa-DPB1\*20:01*) and the cynomolgus T2T reference, a
+6-nt insertion and several substitutions fall in the 5′ half of the site, leaving only
+the 3′-most 10 nt matched. We would not expect the primer to anneal well to those
+alleles.
+
+M1 and M2 are common MCM haplotypes, so this probably accounts for at least some of
+the DPB1 dropouts we have seen.
+
+![The start of the DPB1 3′UTR exon. MCM M4 is written out; a dot means the same base as M4. Red marks a mismatch, gap or inserted base under a primer. Primers are drawn as the sense-strand sequence they bind; both reverse primers extend to the left, so their 3′ ends are on the left.](figures/reverse_primer_alignment.svg){#fig-reverse .column-page fig-alt="Alignment of ten macaque DPB1 sequences around two reverse primer sites. The new site is identical in all sequences except one rhesus assembly. The old site has a 6-nt insertion and substitutions in MCM M1, MCM M2 and the cynomolgus reference."}
+
+## DPB-R-26
+
+The new primer binds 34 nt upstream of the old one. Across these sequences the site has
+one variable position, where M1, M2 and the cynomolgus reference differ from the
+others; the primer has a degenerate base there (Y = C or T) to match both. With that,
+it matches all seven MCM haplotypes, T2T-MFA8 and Mmul_10 exactly. T2T-MMU8 has one
+mismatch, 7 nt from the primer's 3′ end. A single mismatch that far from the 3′ end
+usually still amplifies, but we will look for it when we test rhesus samples.
+
+## The forward primer
+
+We kept DPB-F-26. It has up to three mismatches against these sequences, none closer
+than 9 nt to its 3′ end (@fig-forward); the M1 and M2 alleles have the most, so they
+are the ones to watch in testing. We also looked at two forward primers shifted about
+15 nt toward the start codon, but stayed with the one that has worked for us for years.
+
+![The DPB1 forward primer site in the exon 1 5′UTR, drawn as in @fig-reverse. The forward primer extends to the right, so its 3′ end is on the right.](figures/forward_primer_alignment.svg){#fig-forward .column-page fig-alt="Alignment of ten macaque DPB1 sequences around the forward primer. Up to three mismatches per sequence, all at least nine bases from the primer's 3′ end."}
+
+![Fit of each primer to each macaque DPB1 sequence. A red dot would mark a mismatch within 5 nt of a primer's 3′ end; there are none.](figures/mismatch_summary.svg){#fig-summary fig-alt="Grid of primers by sequences. DPB-R-26 matches all sequences exactly except one mismatch in T2T-MMU8. The old reverse primer site is disrupted in MCM M1, MCM M2 and T2T-MFA8. The forward primer has zero to three mismatches."}
+
+## Primers
+
+| Primer | Sequence (5′→3′) | Length | T~m~, Geneious | T~m~, IDT | |
+|---|---|---|---|---|---|
+| DPB-F-26 | `GCAGCTCTTTTCATTTTGCCATCC` | 24 | 61.7 °C | 57.5 °C | unchanged |
+| DPB-R-26 | `TGCTTGTTCYAAGGCACATTAGTC` | 24 | 59.3 / 61.8 °C[^tm] | 56.5 °C | new |
+| previous reverse | `GTCCTGGAACCAGGTGCTAACG` | 22 | 63.1 °C | | retired |
+
+[^tm]: The two values are for the C and T versions of the degenerate primer.
+
+With DPB-F-26 and DPB-R-26 we expect a product of about 860 bp, roughly 30 bp shorter
+than before; individual alleles will vary a little. The estimate uses the MCM M4 exon
+lengths, with the start of exon 1 and the length of exon 5 taken from the human RefSeq
+transcript.
+
+## What is still open
+
+The analysis here is sequence-only. We will first test the new pair on a pilot set of
+cynomolgus cDNAs that includes M1 and M2 animals. Our rhesus check covered only two
+reference assemblies, and we would like to extend it to the rhesus class II genomic
+assemblies the de Groot group has deposited in GenBank. The 5′ end of the macaque DPB1
+transcript is inferred from the human model; the forward primer's record of producing
+full-length products [@shortreed2020] suggests it is inside the transcribed 5′UTR.
+
+## Data and code
+
+The sequences, primer table, mismatch table and the script that draws the figures are
+in [this post's folder](https://github.com/dholab/niaid-mhc-contract-blog/tree/main/posts/2026-12-03-dpb1-utr-primers).
+The script uses only the Python 3 standard library:
+
+```bash
+cd posts/2026-12-03-dpb1-utr-primers
+python3 scripts/make_figures.py
+```
+
+## Update log {#update-log}
+
+3 December 2026
+: First version. Sequence analysis only; DPB-R-26 ordered.
+
+## References
+
+::: {#refs}
+:::

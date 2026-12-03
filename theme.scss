@@ -1,0 +1,65 @@
+/*-- scss:defaults --*/
+// Plain, print-like typography: one serif face, dark ink, a single link colour.
+$font-family-sans-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+$font-family-monospace: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+$font-size-root: 18px;
+$line-height-base: 1.6;
+$body-color: #1d1d1d;
+$body-bg: #fdfdfb;
+$link-color: #1f4e8c;
+$headings-font-weight: 600;
+$navbar-bg: #fdfdfb;
+$navbar-fg: #1d1d1d;
+$navbar-hl: #1f4e8c;
+$footer-bg: #fdfdfb;
+$border-color: #dcdcd6;
+$code-color: #1d1d1d;
+$table-border-color: #dcdcd6;
+
+/*-- scss:rules --*/
+// Title block: plain title and a one-line byline, no labels or tag chips.
+.quarto-title-meta-heading,
+.quarto-categories,
+.quarto-title .quarto-categories { display: none !important; }
+
+#title-block-header { margin-bottom: 2rem; }
+.quarto-title .title { font-size: 2.1rem; line-height: 1.2; }
+.quarto-title .subtitle { font-size: 1.15rem; color: #555; font-style: italic; margin-top: .4rem; }
+.quarto-title-block .description { display: none; }
+
+.quarto-title-meta {
+  display: block !important;
+  margin-top: .75rem;
+  color: #555;
+  font-size: .95rem;
+}
+.quarto-title-meta > div { display: inline; }
+.quarto-title-meta-contents, .quarto-title-meta-contents p { display: inline; margin: 0; }
+.quarto-title-meta > div:first-child .quarto-title-meta-contents p:not(:last-child)::after { content: " and "; }
+.quarto-title-meta-contents p { white-space: nowrap; }
+.quarto-title-meta > div + div::before { content: " · "; }
+
+h2 { margin-top: 2.2rem; font-size: 1.45rem; border-bottom: none; }
+h3 { font-size: 1.15rem; }
+
+// Sequences and primer names read as data
+code { background: transparent; padding: 0; font-size: .88em; }
+
+// Figures and captions
+.figure-caption, figcaption { font-size: .9rem; color: #444; }
+
+// Tables: hairlines only
+.table { font-size: .95rem; }
+.table > :not(caption) > * > * { padding: .45rem .6rem; }
+
+// Home page listing: date, title, one-line description; no thumbnails or chips
+.quarto-listing-default .listing-categories,
+.quarto-listing-default .thumbnail { display: none; }
+.quarto-post .listing-title { font-size: 1.3rem; }
+.quarto-post .listing-subtitle { font-style: italic; color: #555; }
+
+.nav-footer { font-size: .85rem; color: #666; border-top: 1px solid #dcdcd6; }
+
+@media (max-width: 576px) {
+  .quarto-title .title { font-size: 1.65rem; }
+}

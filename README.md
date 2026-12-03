@@ -1,8 +1,8 @@
-# Macaque MHC Class II Primers
+# NIAID MHC Contract Blog
 
-A public data blog from the DHO lab describing improved MHC class II primers in macaques.
+Methods notes and data on macaque MHC genotyping from the DHO lab.
 
-**Site:** https://dholab.github.io/macaque-mhc-ii-primers/
+**Site:** https://dholab.github.io/niaid-mhc-contract-blog/
 
 ## Writing a post
 

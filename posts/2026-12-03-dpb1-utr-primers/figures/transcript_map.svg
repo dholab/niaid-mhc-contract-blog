@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 314" width="960" height="314" role="img" aria-label="DPB1 primer positions" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>DPB1 primer positions</title>
+<style>.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}</style>
+<rect width="960" height="314" fill="#ffffff"/>
+<text x="30.0" y="44.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="600" >Genomic DNA (MCM M4, to scale)</text>
+<line x1="30.0" y1="78" x2="930.0" y2="78" stroke="#9ca3af" stroke-width="2"/>
+<rect x="42.61328599458096" y="67" width="12.781463141175365" height="22" fill="#4b5563"/>
+<text x="49.0" y="106.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >1</text>
+<rect x="399.9056339344109" y="67" width="22.199383350462483" height="22" fill="#4b5563"/>
+<text x="411.0" y="106.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >2</text>
+<rect x="762.3273848453705" y="67" width="23.712977669812176" height="22" fill="#4b5563"/>
+<text x="774.2" y="106.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >3</text>
+<rect x="830.6913949359993" y="67" width="9.333831635989895" height="22" fill="#4b5563"/>
+<text x="835.4" y="106.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >4</text>
+<rect x="867.7744557600673" y="67" width="3.0" height="22" fill="#4b5563"/>
+<text x="869.3" y="106.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >5</text>
+<rect x="894.6827992151733" y="67" width="35.317200784826696" height="22" fill="#4b5563"/>
+<text x="912.3" y="106.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >6</text>
+<text x="934.0" y="82.0" font-size="14" fill="#59636e" text-anchor="start" font-weight="normal" >…</text>
+<text x="30.0" y="124.0" font-size="11" fill="#8c959f" text-anchor="start" font-weight="normal" >The primers sit ~10 kb apart in genomic DNA but ~0.9 kb apart once introns are spliced out.</text>
+<text x="30.0" y="170.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="600" >Spliced mRNA → cDNA (to scale)</text>
+<rect x="30.0" y="199" width="108.1779728651237" height="22" fill="#4b5563"/>
+<rect x="30.0" y="203" width="36.350359138068626" height="14" fill="#ffffff" fill-opacity="0.55"/>
+<text x="84.6" y="238.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >exon 1</text>
+<rect x="139.1779728651237" y="199" width="188.62490023942536" height="22" fill="#4b5563"/>
+<text x="234.0" y="238.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >exon 2</text>
+<rect x="328.80287310454906" y="199" width="201.55387071029526" height="22" fill="#4b5563"/>
+<text x="430.1" y="238.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >exon 3</text>
+<rect x="531.3567438148443" y="199" width="78.72865123703116" height="22" fill="#4b5563"/>
+<text x="571.2" y="238.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >exon 4</text>
+<rect x="611.0853950518755" y="199" width="16.2386272944932" height="22" fill="#4b5563"/>
+<rect x="625.4509177972865" y="203" width="1.8731045490821998" height="14" fill="#ffffff" fill-opacity="0.55"/>
+<text x="619.7" y="238.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >5</text>
+<rect x="628.3240223463687" y="199" width="300.6759776536313" height="22" fill="#4b5563"/>
+<rect x="628.3240223463687" y="203" width="300.6759776536313" height="14" fill="#ffffff" fill-opacity="0.55"/>
+<text x="779.2" y="238.0" font-size="11" fill="#59636e" text-anchor="middle" font-weight="normal" >exon 6</text>
+<text x="934.0" y="214.0" font-size="14" fill="#59636e" text-anchor="start" font-weight="normal" >…</text>
+<path d="M33.49241819632881,188 L66.73104549082203,188 l-6,-4 M66.73104549082203,188 l-6,4" stroke="#1b7837" stroke-width="2.5" fill="none"/>
+<text x="33.5" y="181.0" font-size="11" fill="#1b7837" text-anchor="start" font-weight="600" >DPB-F-26</text>
+<line x1="43.95870316733626" y1="56" x2="43.95870316733626" y2="65" stroke="#1b7837" stroke-width="3"/>
+<path d="M691.6312849162011,174 L659.8292098962489,174 l6,-4 M659.8292098962489,174 l6,4" stroke="#b35806" stroke-width="2.5" fill="none"/>
+<text x="693.6" y="178.0" font-size="11" fill="#b35806" text-anchor="start" font-weight="600" >old reverse</text>
+<line x1="899.3076707465196" y1="56" x2="899.3076707465196" y2="65" stroke="#b35806" stroke-width="3"/>
+<path d="M668.6464485235435,188 L635.4078212290502,188 l6,-4 M635.4078212290502,188 l6,4" stroke="#2166ac" stroke-width="2.5" fill="none"/>
+<text x="670.6" y="192.0" font-size="11" fill="#2166ac" text-anchor="start" font-weight="600" >DPB-R-26 (new)</text>
+<line x1="896.4486592544147" y1="56" x2="896.4486592544147" y2="65" stroke="#2166ac" stroke-width="3"/>
+<path d="M41.49241819632881,256 V262 H660.6464485235435 V256" stroke="#2166ac" fill="none" stroke-width="1.5"/>
+<text x="351.1" y="278.0" font-size="12" fill="#2166ac" text-anchor="middle" font-weight="600" >full-length DPB1 cDNA amplicon with DPB-F-26 + DPB-R-26 ≈ 862 bp (previous reverse primer ≈ 894 bp)</text>
+<text x="30.0" y="302.0" font-size="11" fill="#8c959f" text-anchor="start" font-weight="normal" >Pale band = untranslated region (UTR). Exon 1 start and exon 5 length follow the RefSeq HLA-DPB1 transcript; the 3′UTR exon continues beyond the region shown.</text>
+</svg>
