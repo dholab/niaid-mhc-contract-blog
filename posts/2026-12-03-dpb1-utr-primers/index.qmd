@@ -4,6 +4,7 @@ subtitle: "MHC class II UTR primers, part 1: DPB1"
 author:
   - name: Roger Wiseman
   - name: Julie Karl
+  - name: Dave O'Connor
 date: 2026-12-03
 categories: [MHC class II, DPB1, primer design, cynomolgus macaque, rhesus macaque]
 description: >
