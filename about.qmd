@@ -3,9 +3,10 @@ title: "About"
 toc: false
 ---
 
-This blog is written by members of the [DHO lab](https://github.com/dholab). We use
-it to share primer designs, protocols and data from our macaque MHC genotyping work
-as they develop, rather than waiting for a paper. Posts are updated as lab results
+This blog is written by members of the [Dave O'Connor lab](https://dho.pathology.wisc.edu) at the
+University of Wisconsin–Madison. It shares primer designs, protocols and data from our
+work under NIAID contract 75N93021C00006, *Non-human Primate MHC and KIR Allele Discovery
+and Typing Technology Development*, as they develop rather than waiting for a paper. Posts are updated as lab results
 come in; each post keeps a dated log of changes.
 
 Every post lists its authors. Some posts are drafted with

@@ -13,7 +13,8 @@ description: >
 bibliography: references.bib
 ---
 
-*This post was prepared by Claude Opus 5.5 (medium effort) from our alignments,
+*From the [Dave O'Connor lab](https://dho.pathology.wisc.edu) at the University of Wisconsin–Madison. This post was prepared by
+Claude Opus 5.5 (medium effort) from our alignments,
 primer designs and notes. The new primer has been ordered but not yet tested; we will
 add PCR results here when we have them (see the [update log](#update-log)).*
 

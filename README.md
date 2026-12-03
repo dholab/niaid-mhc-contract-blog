@@ -1,6 +1,7 @@
-# NIAID MHC Contract Blog
+# Non-human Primate MHC and KIR Allele Discovery and Typing Technology Development
 
-Methods notes and data on macaque MHC genotyping from the DHO lab.
+Methods notes and data from the Dave O'Connor lab (https://dho.pathology.wisc.edu), University of Wisconsin–Madison, under NIAID
+contract 75N93021C00006.
 
 **Site:** https://dholab.github.io/niaid-mhc-contract-blog/
 

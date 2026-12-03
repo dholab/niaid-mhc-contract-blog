@@ -1,5 +1,5 @@
 ---
-title: "NIAID MHC Contract Blog"
+title: "Non-human Primate MHC and KIR Allele Discovery and Typing Technology Development"
 listing:
   contents: posts
   sort: "date desc"
@@ -11,5 +11,8 @@ page-layout: article
 toc: false
 ---
 
-Methods notes and data from the DHO lab on genotyping the major histocompatibility
-complex (MHC) of macaques.
+Methods notes and data from work carried out by the [Dave O'Connor lab](https://dho.pathology.wisc.edu) at the University of
+Wisconsin–Madison under National Institute of Allergy and Infectious Diseases (NIAID)
+contract 75N93021C00006. The contract supports discovery of major histocompatibility
+complex (MHC), killer-cell immunoglobulin-like receptor (KIR) and Fc receptor alleles in
+non-human primates, and development of methods to genotype them.

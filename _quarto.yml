@@ -3,8 +3,8 @@ project:
   output-dir: _site
 
 website:
-  title: "NIAID MHC Contract Blog"
-  description: "Methods notes and data on macaque MHC genotyping from the DHO lab."
+  title: "Non-human Primate MHC and KIR Allele Discovery and Typing Technology Development"
+  description: "Methods notes and data from NIAID contract 75N93021C00006 at the University of Wisconsin–Madison."
   site-url: "https://dholab.github.io/niaid-mhc-contract-blog/"
   repo-url: "https://github.com/dholab/niaid-mhc-contract-blog"
   navbar:
@@ -14,8 +14,17 @@ website:
       - text: GitHub
         href: https://github.com/dholab/niaid-mhc-contract-blog
   page-footer:
-    left: "DHO lab"
-    right: "[Source on GitHub](https://github.com/dholab/niaid-mhc-contract-blog)"
+    center: |
+      This project has been funded in whole or in part with Federal funds from the
+      National Institute of Allergy and Infectious Diseases, National Institutes of Health,
+      Department of Health and Human Services, under Contract No. 75N93021C00006.
+      The content is solely the responsibility of the authors and does not necessarily
+      represent the official views or policies of the National Institutes of Health or the
+      Department of Health and Human Services, nor does mention of trade names, commercial
+      products or organizations imply endorsement by the U.S. Government.
+
+      [Dave O'Connor lab](https://dho.pathology.wisc.edu), University of Wisconsin–Madison ·
+      [Source on GitHub](https://github.com/dholab/niaid-mhc-contract-blog)
 
 format:
   html:
